@@ -1,0 +1,13 @@
+{
+    "configurations": [
+        {
+            "name": "Mac",
+            "includePath": [
+                "${default}"
+            ],
+            "defines": [],
+            "compilerPath": "/Library/Developer/CommandLineTools/usr/bin/g++"
+        }
+    ],
+    "version": 4
+}
