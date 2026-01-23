@@ -35,7 +35,9 @@ auto rle_decompress(const std::string& input) -> std::string {
 
   for (auto i = 0; i < (int)parts.size() - 1; i += 1) {
     auto adjustment = i ? 1 : 0;
+    // the count
     auto n = std::stoi(parts[i].substr(0 + adjustment, 1).data());
+    // the 4
     output += std::string(n, parts[i + 1].at(0));
   }
 
