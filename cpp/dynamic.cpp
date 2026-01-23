@@ -1,16 +1,17 @@
 #include "./dynamic.hpp"
 
-Value dam = Array{
-    1, 2,
-    Array{3, 4,
-          Array{5, Array{6, Array{7, Array{8, Object{{"a", "b"},
-                                                     {"b", Array{1, 2}}}}}}}}};
-
-Value dim = Object{{"bro", 12}};
-
-Value boo = "we can do that?!";
-
 int main() {
+    Value dam = Array{
+        1, 2,
+        Array{3, 4,
+              Array{5,
+                    Array{6, Array{7, Array{8, Object{{"a", "b"},
+                                                      {"b", Array{1, 2}}}}}}}}};
+
+    Value dim = Object{{"bro", 12}};
+
+    Value boo = "we can do that?!";
+
     print(dam);
     print(dim);
     print(boo);
