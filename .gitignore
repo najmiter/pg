@@ -3,3 +3,5 @@ main
 hello
 .DS_Store
 dynamic
+node_modules
+bun.lock
